@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rivera - Registration</title>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Rivera Tech Event</h1>
+        <p>Registration Form</p>
+    </header>
+
+    <!-- Form Section -->
+    <div>
+        <form>
+
+            <h2>Register Now</h2>
+
+            <!-- Name -->
+            <label>Name:</label><br>
+            <input type="text" name="name" required placeholder="Enter your name">
+            
+            <br><br>
+
+            <!-- Phone -->
+            <label>Phone:</label><br>
+            <div>
+                <select name="country_code">
+                    <option value="91">+91</option>
+                </select>
+
+                <input type="tel" name="mobile" required placeholder="Enter number">
+            </div>
+
+            <br><br>
+
+            <!-- Email -->
+            <label>Email:</label><br>
+            <input type="email" name="email" required placeholder="Enter your email">
+
+            <br><br>
+
+            <!-- Event Selection -->
+            <label>Select Event:</label><br>
+
+            <div>
+                <input type="radio" name="event" value="Web Designing" required> Web Designing <br><br>
+                <input type="radio" name="event" value="Robotics"> Robotics <br><br>
+                <input type="radio" name="event" value="Hackathon"> Hackathon <br><br>
+                <input type="radio" name="event" value="AI Workshop"> AI Workshop
+            </div>
+
+            <br><br>
+
+            <!-- Submit -->
+            <input type="submit" value="Register">
+
+        </form>
+    </div>
+
+</body>
+</html>

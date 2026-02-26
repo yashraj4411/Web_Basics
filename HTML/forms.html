@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form >
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter the name" name="name"><br>
+
+        <p>Gender
+        <label for="gender"></label>
+        <ul style="list-style: none; display: flex;">
+            <li type="none"><input type="radio" name="gender" value="male">male</li>
+            <li type="none"><input type="radio" name="gender" value="female">female</li>
+        </ul>
+        </p>
+        <br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" max="100" min="0" name="age"><br><br>
+
+        <p>Skills</p>
+        <ul>
+            <li type="none"><input type="checkbox" value="html"> HTML</li>
+            <li type="none"><input type="checkbox" value="css"> CSS</li>
+            <li type="none"><input type="checkbox" value="javascript"> JavaScript</li>
+        </ul>
+
+        <label for="mail">E-mail:</label>
+        <input type="email" id="mail" name="mail"><br><br>
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" placeholder="Enter password" name="pass"><br><br>
+
+        <label for="tel">Phone:</label>
+        <select name="country_code" id="country_code">
+            <option value="91">India (+91)</option>
+            <option value="1">USA (+1)</option>
+            <option value="44">UK (+44)</option>
+        </select>
+        <input type="tel" id="tel" placeholder="Enter phone number"><br><br>
+        <label for="date">DOB:</label>
+        <input type="date" id="date"><br><br>
+
+        <label for="file">Upload File:</label>
+        <input type="file" id="file" accept=".pdf" size="2kb"><br><br>
+
+        <p>State:
+            <select name="state" id="state">
+            <option value="select state">Select State</option>
+            <option value="Jharkhand">Jharkhand</option>
+            <option value="Bihar">Bihar</option>
+            <option value="uk">uttar pardesh</option>
+            </select>
+        </p><br><br>
+        <p>Feedback:</p> 
+        <textarea name="feedback" id="feedback" cols="30" rows="5" placeholder="Enter your feedback here..."></textarea>
+        <br><br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>
