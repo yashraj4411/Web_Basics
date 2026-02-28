@@ -1,4 +1,4 @@
-import { Rooms } from "../model/rooms";
+import { Rooms } from "../model/rooms.js";
 
 export const roomsAvailabity: Rooms[] = [
     {roomNumber:101, isOccupied: false},
